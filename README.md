@@ -93,18 +93,6 @@ Euler 국소 오차는 $\tfrac{h^2}{2}a + O(h^3)$, $a=\ddot x=\partial_tv+(\nabl
 ### 수학 설명과 관찰
 - 본문에는 발표에 필요한 핵심 식과 관찰 3개(①②③)만 보이고, 전체 유도·지표 정의·추가 관찰 4개는 "펼쳐 보기"에 접혀 있습니다.
 
-### 로컬 실행
-빌드 과정이 없는 정적 사이트입니다.
-```bash
-python3 -m http.server 8000
-```
-브라우저에서 `http://localhost:8000` (테스트: `http://localhost:8000/tests/`). `index.html`을 파일로 직접 열어도 동작합니다.
-
-### GitHub Pages 배포
-1. 이 폴더를 GitHub 저장소로 push
-2. Settings → Pages → Source: `Deploy from a branch`, Branch: `main` / `(root)`
-3. <https://lks1225.github.io/flow-matching-coupling-viz/>에서 접속
-
 ---
 
 ## 3. 구현 세부사항
